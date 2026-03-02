@@ -1,0 +1,82 @@
+
+
+/* Definition List Styles */
+dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    margin: 0;
+}
+
+dt {
+    font-weight: bold;
+    color: #667eea;
+    grid-column: 1;
+}
+
+dd {
+    grid-column: 2;
+    margin: 0;
+}
+
+/* Border country article styles */
+.border-country-card {
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.border-country-card:hover,
+.border-country-card:focus {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    outline: 2px solid #667eea;
+}
+
+.border-country-flag-container {
+    margin: 0 0 0.5rem 0;
+}
+
+.border-country-flag {
+    width: 50px;
+    height: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 3px;
+}
+
+.border-country-name {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Figure styles */
+figure {
+    margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    dl {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    
+    dt {
+        grid-column: 1;
+        margin-top: 1rem;
+    }
+    
+    dt:first-of-type {
+        margin-top: 0;
+    }
+    
+    dd {
+        grid-column: 1;
+        margin-left: 1rem;
+    }
+}

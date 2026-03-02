@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🌍 Country Explorer</h1>
+    </header>
+
+    <main>
+        <!-- Search Section -->
+        <section class="search-container">
+            <h2>Search for a Country</h2>
+            <form id="search-form">
+                <input 
+                    type="text" 
+                    id="country-input" 
+                    placeholder="Enter country name (e.g., Canada, France, Japan)..."
+                    required
+                >
+                <button type="submit" id="search-btn">Search</button>
+            </form>
+        </section>
+
+        <!-- Loading Spinner (hidden by default) -->
+        <div id="loading-spinner" class="spinner hidden">
+            <div class="loader"></div>
+            <p>Loading country data...</p>
+        </div>
+
+        <!-- Error Message (hidden by default) -->
+        <div id="error-message" class="error hidden">
+            <p>❌ Oops! Something went wrong. Please try again.</p>
+        </div>
+
+        <!-- Country Information Display -->
+        <section id="country-info" class="country-card hidden">
+            
+        </section>
+
+        <!-- Bordering Countries Display -->
+        <section id="bordering-countries" class="border-grid hidden">
+            <h3>Bordering Countries</h3>
+            <div class="border-countries-container">
+                
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 2700354 | Data from REST Countries API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
